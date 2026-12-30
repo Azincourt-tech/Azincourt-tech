@@ -1,9 +1,15 @@
 name: Arena
 
-# Uma issue com o título "atacar" rola o dado contra o chefe do README.
 on:
+  # Uma issue com o título "atacar" rola o dado contra o chefe do README
   issues:
     types: [opened]
+  # Troca o período do acampamento: 5h, 8h, 17h e 19h em Brasília (UTC-3).
+  # O minuto 7 foge do horário cheio, quando a fila do GitHub atrasa mais.
+  schedule:
+    - cron: '7 8,11,20,22 * * *'
+  # Botão "Run workflow", para atualizar na mão
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -16,7 +22,7 @@ concurrency:
 
 jobs:
   turno:
-    if: github.event.issue.title == 'atacar'
+    if: github.event_name != 'issues' || github.event.issue.title == 'atacar'
     runs-on: ubuntu-latest
     timeout-minutes: 5
     env:
@@ -24,7 +30,7 @@ jobs:
     steps:
       - uses: actions/checkout@v5
         with:
-          ref: ${{ github.event.repository.default_branch }}
+          ref: ${{ github.ref_name }}
 
       - uses: actions/setup-dotnet@v5
         with:
@@ -33,14 +39,14 @@ jobs:
       - name: Buscar os ataques
         run: gh issue list --state open --limit 100 --json number,title,author > "$RUNNER_TEMP/ataques.json"
 
-      - name: Rolar os dados
+      - name: Rolar os dados e redesenhar
         run: dotnet run jogo/arena.cs -- "$RUNNER_TEMP/ataques.json" "$RUNNER_TEMP/respostas.json"
 
       - name: Salvar o turno
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add --all README.md arte jogo/estado.json
+          git add --all README.md arte/turno jogo/estado.json
           git diff --cached --quiet || git commit -m "Arena: novo turno"
           git push
 

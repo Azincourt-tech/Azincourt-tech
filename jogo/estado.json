@@ -4,6 +4,7 @@
   "derrotados": 0,
   "turno": 0,
   "ultimoGolpe": null,
+  "visitantes": [],
   "jogadores": {},
   "processadas": []
 }
