@@ -1,6 +1,6 @@
 <!-- A arte dos painéis sai de arte/gerar.mjs. O acampamento e a arena são atualizados por jogo/arena.cs. -->
 <!-- acampamento:inicio -->
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="arte/turno/acampamento-0-noite.svg"><img src="arte/turno/acampamento-0-noite.svg" alt="Willian da Silva Almeida. Classe: full stack (.NET e Vue.js). Nível: 5 anos criando SaaS. Missão: terminar o Component Gallery. “Puxe um tronco e sente. O que você quer saber?” É noite no acampamento. Na fogueira: Bardo, Ladina, Druida." width="100%"></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="arte/turno/acampamento-1-noite.svg"><img src="arte/turno/acampamento-1-noite.svg" alt="Willian da Silva Almeida. Classe: full stack (.NET e Vue.js). Nível: 5 anos criando SaaS. Missão: terminar o Component Gallery. “Puxe um tronco e sente. O que você quer saber?” É noite no acampamento. Na fogueira: Bardo, Ladina, Druida." width="100%"></picture></p>
 <!-- acampamento:fim -->
 
 <details open>
@@ -39,7 +39,7 @@
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="arte/fala-6.svg"><img src="arte/fala-6.svg" alt="6. [Atacar] Tem algo atrás da barraca..." width="100%"></picture></p>
 
 <!-- arena:inicio -->
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="arte/turno/arena-0.svg"><img src="arte/turno/arena-0.svg" alt="O Null Errante está com 60 de 60 de vida. Nenhum chefe caiu ainda. Ninguém atacou ainda. Comece você." width="100%"></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="arte/turno/arena-1.svg"><img src="arte/turno/arena-1.svg" alt="O Null Errante está com 50 de 60 de vida. Nenhum chefe caiu ainda. Azincourt-tech causou 10 de dano. Azincourt-tech: 10 de dano." width="100%"></picture></p>
 <!-- arena:fim -->
 
 <p><a href="https://github.com/Azincourt-tech/Azincourt-tech/issues/new?title=atacar&body=Clique+em+Create+para+rolar+o+d20.+N%C3%A3o+precisa+mudar+nada."><img src="arte/atacar.svg" alt="Rolar o d20. Abre uma issue pronta: é só clicar em Create. Um 20 causa 40 de dano, um 1 cura o chefe, e cada pessoa ataca uma vez por hora." width="100%"></a></p>
