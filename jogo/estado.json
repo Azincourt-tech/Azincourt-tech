@@ -1,0 +1,9 @@
+{
+  "chefe": 0,
+  "vida": 60,
+  "derrotados": 0,
+  "turno": 0,
+  "ultimoGolpe": null,
+  "jogadores": {},
+  "processadas": []
+}

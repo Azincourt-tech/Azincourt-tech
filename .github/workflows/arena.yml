@@ -1,0 +1,51 @@
+name: Arena
+
+# Uma issue com o título "atacar" rola o dado contra o chefe do README.
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+
+# Um turno por vez. Se um turno na fila for cancelado, o seguinte processa os ataques dele,
+# porque cada execução lê todas as issues abertas.
+concurrency:
+  group: arena
+
+jobs:
+  turno:
+    if: github.event.issue.title == 'atacar'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+
+      - uses: actions/setup-dotnet@v5
+        with:
+          dotnet-version: 10.0.x
+
+      - name: Buscar os ataques
+        run: gh issue list --state open --limit 100 --json number,title,author > "$RUNNER_TEMP/ataques.json"
+
+      - name: Rolar os dados
+        run: dotnet run jogo/arena.cs -- "$RUNNER_TEMP/ataques.json" "$RUNNER_TEMP/respostas.json"
+
+      - name: Salvar o turno
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add --all README.md arte jogo/estado.json
+          git diff --cached --quiet || git commit -m "Arena: novo turno"
+          git push
+
+      - name: Responder e fechar as issues
+        run: |
+          jq -c '.[]' "$RUNNER_TEMP/respostas.json" | while read -r resposta; do
+            gh issue close "$(jq -r .numero <<< "$resposta")" --comment "$(jq -r .mensagem <<< "$resposta")" < /dev/null
+          done
