@@ -1,28 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 390" role="img" aria-label="Acampamento em pixel art (noite): alguém de capuz usa o notebook ao lado da fogueira">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 390" role="img" aria-label="Acampamento em pixel art (dia): alguém de capuz usa o notebook ao lado da fogueira">
 <style>
 text{font-family:ui-monospace,SFMono-Regular,Consolas,Menlo,monospace}
-.ceu0{fill:#17130f;animation:ceu0 7s ease-in-out .5s both}@keyframes ceu0{from{fill:#2f2a2a}}
-.ceu1{fill:#17130f;animation:ceu1 7s ease-in-out .5s both}@keyframes ceu1{from{fill:#573e34}}
-.ceu2{fill:#17130f;animation:ceu2 7s ease-in-out .5s both}@keyframes ceu2{from{fill:#8a5236}}
-.ceu3{fill:#17130f;animation:ceu3 7s ease-in-out .5s both}@keyframes ceu3{from{fill:#c97537}}
-.ceu4{fill:#17130f;animation:ceu4 7s ease-in-out .5s both}@keyframes ceu4{from{fill:#f0a24a}}
-.morro{fill:#1d1712;animation:morro 7s ease-in-out .5s both}@keyframes morro{from{fill:#4a3529}}
-.pinho0{fill:#2a2119;animation:pinho0 7s ease-in-out .5s both}@keyframes pinho0{from{fill:#33291f}}
-.pinho1{fill:#241c15;animation:pinho1 7s ease-in-out .5s both}@keyframes pinho1{from{fill:#2b221a}}
-.chao{fill:#2a2119;animation:chao 7s ease-in-out .5s both}@keyframes chao{from{fill:#3f3024}}
-.topo{fill:#3a2d21;animation:topo 7s ease-in-out .5s both}@keyframes topo{from{fill:#574230}}
-.lona0{fill:#6b5038;animation:lona0 7s ease-in-out .5s both}@keyframes lona0{from{fill:#8a6442}}
-.lona1{fill:#4a3727;animation:lona1 7s ease-in-out .5s both}@keyframes lona1{from{fill:#644730}}
-.lona2{fill:#1a140f;animation:lona2 7s ease-in-out .5s both}@keyframes lona2{from{fill:#1f1712}}
-.tinta{fill:#f3e9dc}
-.apagado{fill:#a8998a;animation:apagado 7s ease-in-out .5s both}@keyframes apagado{from{fill:#dcc4ab}}
-.estrelas{opacity:1;animation:estrelas 7s ease-in-out .5s both}@keyframes estrelas{from{opacity:0.3}}
-.nuvens{opacity:0;animation:nuvens 7s ease-in-out .5s both}@keyframes nuvens{from{opacity:0.35}}
-.fogo{opacity:1}
-.luz{opacity:1;animation:luz 7s ease-in-out .5s both}@keyframes luz{from{opacity:0.7}}
-.fumaca{opacity:0}
-.sol{transform:translate(-64px,360px);animation:sol 7s ease-in-out .5s both}@keyframes sol{from{transform:translate(-64px,192px)}}
-.lua{transform:translate(0px,48px);animation:lua 7s ease-in-out .5s both}@keyframes lua{from{transform:translate(0px,360px)}}
+.ceu0{fill:#b9d3d6;animation:ceu0 7s ease-in-out .5s both}@keyframes ceu0{from{fill:#8d9a9c}}
+.ceu1{fill:#c6dad6;animation:ceu1 7s ease-in-out .5s both}@keyframes ceu1{from{fill:#a9aca1}}
+.ceu2{fill:#d3e0d3;animation:ceu2 7s ease-in-out .5s both}@keyframes ceu2{from{fill:#c9b597}}
+.ceu3{fill:#e0e5ce;animation:ceu3 7s ease-in-out .5s both}@keyframes ceu3{from{fill:#e3bd8f}}
+.ceu4{fill:#ebe6c8;animation:ceu4 7s ease-in-out .5s both}@keyframes ceu4{from{fill:#f3cb96}}
+.morro{fill:#a9bf9d;animation:morro 7s ease-in-out .5s both}@keyframes morro{from{fill:#948f74}}
+.pinho0{fill:#5f8260;animation:pinho0 7s ease-in-out .5s both}@keyframes pinho0{from{fill:#56664f}}
+.pinho1{fill:#547556;animation:pinho1 7s ease-in-out .5s both}@keyframes pinho1{from{fill:#4b5a47}}
+.chao{fill:#a58a5e;animation:chao 7s ease-in-out .5s both}@keyframes chao{from{fill:#8a7350}}
+.topo{fill:#7f9a5b;animation:topo 7s ease-in-out .5s both}@keyframes topo{from{fill:#6f7d4e}}
+.lona0{fill:#c79a63;animation:lona0 7s ease-in-out .5s both}@keyframes lona0{from{fill:#b58a58}}
+.lona1{fill:#a27a4b;animation:lona1 7s ease-in-out .5s both}@keyframes lona1{from{fill:#8f6a42}}
+.lona2{fill:#4a3727;animation:lona2 7s ease-in-out .5s both}@keyframes lona2{from{fill:#3d2d20}}
+.tinta{fill:#2b221b;animation:tinta 7s ease-in-out .5s both}@keyframes tinta{from{fill:#221a14}}
+.apagado{fill:#564a3d;animation:apagado 7s ease-in-out .5s both}@keyframes apagado{from{fill:#40352b}}
+.estrelas{opacity:0;animation:estrelas 7s ease-in-out .5s both}@keyframes estrelas{from{opacity:0.15}}
+.nuvens{opacity:1;animation:nuvens 7s ease-in-out .5s both}@keyframes nuvens{from{opacity:0.7}}
+.fogo{opacity:0}
+.luz{opacity:0;animation:luz 7s ease-in-out .5s both}@keyframes luz{from{opacity:0.2}}
+.fumaca{opacity:1}
+.sol{transform:translate(0px,48px);animation:sol 7s ease-in-out .5s both}@keyframes sol{from{transform:translate(-64px,192px)}}
+.lua{transform:translate(0px,360px)}
 .e0,.e1,.e2{animation:pisca 4s steps(2) infinite}.e1{animation-delay:1.3s}.e2{animation-delay:2.6s}
 .f0,.f1,.f2{opacity:0;animation:chama .66s steps(1) infinite}.f0{opacity:1}.f1{animation-delay:.22s}.f2{animation-delay:.44s}
 .brilho{animation:brilho 2.4s ease-in-out infinite}

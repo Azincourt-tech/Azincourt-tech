@@ -1,6 +1,6 @@
 <!-- A arte dos painéis sai de arte/gerar.mjs. O acampamento e a arena são atualizados por jogo/arena.cs. -->
 <!-- acampamento:inicio -->
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="arte/turno/acampamento-1-noite.svg"><img src="arte/turno/acampamento-1-noite.svg" alt="Willian da Silva Almeida. Classe: full stack (.NET e Vue.js). Nível: 5 anos criando SaaS. Missão: terminar o Component Gallery. “Puxe um tronco e sente. O que você quer saber?” É noite no acampamento. Na fogueira: Bardo, Ladina, Druida." width="100%"></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="arte/turno/acampamento-1-dia.svg"><img src="arte/turno/acampamento-1-dia.svg" alt="Willian da Silva Almeida. Classe: full stack (.NET e Vue.js). Nível: 5 anos criando SaaS. Missão: terminar o Component Gallery. “Puxe um tronco e sente. O que você quer saber?” É dia no acampamento. Na fogueira: Bardo, Ladina, Druida." width="100%"></picture></p>
 <!-- acampamento:fim -->
 
 <details open>
