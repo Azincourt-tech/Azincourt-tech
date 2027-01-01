@@ -1,24 +1,25 @@
 {
   "chefe": 0,
-  "vida": 50,
+  "vida": 46,
   "derrotados": 0,
-  "turno": 1,
+  "turno": 2,
   "ultimoGolpe": {
     "login": "Azincourt-tech",
-    "dado": 10,
-    "dano": 10,
+    "dado": 4,
+    "dano": 4,
     "chefe": "Null Errante",
     "derrotou": false
   },
   "visitantes": [],
   "jogadores": {
     "Azincourt-tech": {
-      "dano": 10,
-      "golpes": 1,
-      "ultimo": "2026-12-30T23:57:13.7348968+00:00"
+      "dano": 14,
+      "golpes": 2,
+      "ultimo": "2027-01-01T20:53:01.2000617+00:00"
     }
   },
   "processadas": [
-    1
+    1,
+    2
   ]
 }
